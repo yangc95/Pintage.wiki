@@ -3,7 +3,7 @@ Welcome to the Pinterxtine wiki!
 
 Pinterxtine Live
 
-* [MVP list](https://github.com/yangc95/Pinterxtine.wiki.git)
+* [MVP list](https://github.com/yangc95/Pinterxtine/wiki/mvp-list)
 * Schema
 * Sample State
 * Frontend routes and components
