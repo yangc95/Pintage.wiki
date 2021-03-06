@@ -1,4 +1,4 @@
-**Welcome to the Pinterxtine wiki!**
+Welcome to the Pinterxtine wiki!
 # Pinterxtine Design Documents
 
 
