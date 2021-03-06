@@ -3,9 +3,9 @@ Welcome to the Pinterxtine wiki!
 
 Pinterxtine Live
 
-MVP list
-Schema
-Sample State
-Frontend routes and components
-Backend routes
+* [MVP list](https://github.com/yangc95/Pinterxtine/wiki/mvp-list)
+* Schema
+* Sample State
+* Frontend routes and components
+* Backend routes
 
