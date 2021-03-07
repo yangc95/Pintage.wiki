@@ -16,41 +16,35 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+
 ## `pins`
 
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|``||not null|
-|``||not null|
-|``||not null|
-|``||not null|
+|`image_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-
 
 ## `boards`
 
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`title`|string|not null, unique|
-|`image_url`|string|not null|
-|``||not null|
-|``||not null|
-|``||not null|
-|``||not null|
+|`name`|string|not null, unique|
+|`pin_id`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+
+* index on `pin_id`
 
 ## `follows`
 
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|``||not null|
-|``||not null|
-|``||not null|
-|``||not null|
+|`follower_id`|integer|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+
+* index on `follower_id`
