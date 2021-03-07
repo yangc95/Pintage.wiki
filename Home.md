@@ -1,10 +1,10 @@
-Welcome to the Pinterxtine wiki!
-# Pinterxtine Design Documents
+Welcome to the Pintage wiki!
+# Pintage Design Documents
 
-Pinterxtine Live
+PintageLive
 
-* [MVP list](https://github.com/yangc95/Pinterxtine/wiki/mvp-list)
-* [Schema](https://github.com/yangc95/Pinterxtine/wiki/schema)
+* [MVP list](https://github.com/yangc95/Pintage/wiki/mvp-list)
+* [Schema](https://github.com/yangc95/Pintage/wiki/schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
