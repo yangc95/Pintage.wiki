@@ -1,6 +1,6 @@
 # MVP List
 
-Pinterxtine, a Pinterest clone, is an image sharing and social media application that allow users to create boards and pins which can be viewed and followed by other users.
+Pintage, a Pinterest clone, is an image sharing and social media application that allow users to create boards and pins which can be viewed and followed by other users.
 
 ### 1. Hosting on Heroku (03/--/2020)
 ### 2. New account creation, login, and guest/demo login (03/--/2020,0 days)
