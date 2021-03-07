@@ -14,6 +14,7 @@ Pintage, a Pinterest clone, is an image sharing and social media application tha
 * User can create and name a Board
 * User can add image Pins to a Board
 ### 5. Follows (03/--/2020,0 days)
+* Users can follow other Users
 ### 6. Discover Feed on HomePage (03/--/2020,0 days)
 * When signed in, can view images
 * When signed in, can add images as Pins to a Board
