@@ -22,7 +22,8 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`image_url`|string|not null|
+|`title`|string|not null|
+|`about`|text||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
