@@ -23,7 +23,7 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
-|`about`|text||
+|`about`|text|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
@@ -33,7 +33,7 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`name`|string|not null, unique|
-|`pin_id`|integer|not null|
+|`pin_id`|integer||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
@@ -44,8 +44,12 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`follower_id`|integer|not null, indexed|
+|`following_id`|integer|not null, indexed|
+|`followed_id`|integer|not null, indexed|
+|`board_id`|integer|indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* index on `follower_id`
+* index on `following_id`
+* index on `followed_id`
+* index on `board_id`
