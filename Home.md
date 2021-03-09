@@ -5,7 +5,7 @@ PintageLive
 
 * [MVP list](https://github.com/yangc95/Pintage/wiki/mvp-list)
 * [Schema](https://github.com/yangc95/Pintage/wiki/schema)
-* Sample State
+* [Sample State](https://github.com/yangc95/Pintage/wiki/sample-state)
 * Frontend routes and components
 * Backend routes
 
