@@ -24,6 +24,7 @@
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
 |`about`|text|not null|
+|`image_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
@@ -44,8 +45,8 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`following_id`|integer|not null, indexed|
-|`followed_id`|integer|not null, indexed|
+|`following_id`|integer|indexed|
+|`followed_id`|integer|indexed|
 |`board_id`|integer|indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
