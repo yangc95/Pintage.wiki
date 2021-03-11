@@ -28,8 +28,7 @@
   * `DELETE /api/boards/:id` - remove a board
 
 ### `follows`
-  * `GET /api/boards` - returns user boards
-  * `GET /api/boards/:id` - returns a board with pins
-  * `POST /api/boards` - creates a board
-  * `PATCH /api/boards/:id` - edit a board
-  * `DELETE /api/boards/:id` - remove a board
+  * `GET /api/follows` - returns all follows
+  * `GET /api/follows/:id` - returns a 
+  * `POST /api/follows` - creates a follow
+  * `DELETE /api/follows/:id` - remove a follow
