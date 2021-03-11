@@ -61,10 +61,12 @@
         }
     },
     ui : {
-        date : new Date(), 
-        errors : [],   
+        date : new Date(),
         loading : {}
     },
+    errors: {
+        
+    }
     session : {
         currentUser : user1
     }
