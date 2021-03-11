@@ -29,6 +29,6 @@
 
 ### `follows`
   * `GET /api/follows` - returns all follows
-  * `GET /api/follows/:id` - returns a 
+  * `GET /api/follows/:id` - returns a followed user
   * `POST /api/follows` - creates a follow
   * `DELETE /api/follows/:id` - remove a follow
