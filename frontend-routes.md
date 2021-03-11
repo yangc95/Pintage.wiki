@@ -23,3 +23,7 @@
   * BoardIndex
   * BoardIndexItem
 
+* `/following`
+  * FollowIndex
+  * FollowIndexItem
+
