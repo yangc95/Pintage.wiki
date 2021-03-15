@@ -12,7 +12,7 @@
                 followers: [2, 3]
             },
             2 : {
-                id: 2
+                id: 2,
                 username : 'user2',
                 email: 'user2@gmail.com',
                 pins: [2],
@@ -41,7 +41,7 @@
                 id: 1,
                 name : "Board1",
                 user_id : 1,
-                pins: [1, 2, 3, 4]
+                pins: [1, 2, 3, 4],
                 followers: [1, 2]
             }
         },
@@ -71,7 +71,7 @@
     },
     errors: {
         
-    }
+    },
     session : {
         currentUser : 1
     }
