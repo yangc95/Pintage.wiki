@@ -3,78 +3,78 @@
 {
     entities : {
         users : {
-            byId : {
-                "user1" : {
-                    username : "user1",
-                    email: "user1@gmail.com"
-                 },
-                 "user2" : {
-                     username : "user2",
-                     email: "user2@gmail.com"
-                 }     
+            1 : {
+                id: 1,
+                username : 'user1',
+                email: 'user1@gmail.com',
+                pins: [1, 3],
+                boards: [1],
+                followers: [2, 3]
             },
-            allIds : ["user1", "user2"]
+            2 : {
+                id: 2
+                username : 'user2',
+                email: 'user2@gmail.com',
+                pins: [2],
+                boards: [2],
+                followers: [1]     
+            }
         },
         pins : {
-            byId : {
-                "pin1" : {
-                    title : "Pin 1",
-                    about : "This is the first pin",
-                    imageUrl : "food.jpeg",
-                    user_id : "user1"
-                },
-                "pin2" : {
-                    title : "Pin2",
-                    about : "This is the second pin",
-                    imageUrl : "food1.jpeg",
-                    user_id : "user2"
-                }
-          },
-          allIds : ["pins1", "pins2"]
+            1 : {
+                id: 1,
+                title : "Pin 1",
+                about : "This is the first pin",
+                imageUrl : "food.jpeg",
+                user_id : 1
+            },
+            2 : {
+                id: 2,
+                title : "Pin2",
+                about : "This is the second pin",
+                imageUrl : "food1.jpeg",
+                user_id : 2
+            }
         },
         boards : {
-            byId : {
-                "board1" : {
-                    name : "Board1",
-                    user_id : "user1",
-                    pin_id: "pin1"
-               }
-            },
-            allIds : ["board1", "board2"]
+            1 : {
+                id: 1,
+                name : "Board1",
+                user_id : 1,
+                pins: [1, 2, 3, 4]
+                followers: [1, 2]
+            }
         },
         follows : {
-            byId : {
-                "follow1" : {
-                    following_id : user1,
-                    followed_id : user2,
-                    board_id: board1                
-                },
-                "follow2" : {
-                    following_id : user1,
-                    followed_id : null,
-                    board_id: board1
-                },
-                "follow3" : {
-                    following_id : user1,
-                    followed_id : user3,
-                    board_id: null
-                }
-            }, 
-            allIds : ["follow1", "follow2"]
+            1 : {
+                id: 1,
+                following_id : 1,
+                followed_id : 2,
+                board_id: 1                
+            },
+            2 : {
+                id: 2,
+                following_id : 1,
+                followed_id : null,
+                board_id: 1
+            },
+            3 : {
+                id: 3,
+                following_id : 1,
+                followed_id : 3,
+                board_id: null
             }
         }
     },
     ui : {
-        date : new Date(),
         loading : {}
     },
     errors: {
         
     }
     session : {
-        currentUser : user1
+        currentUser : 1
     }
-    
 }
 
 ```
