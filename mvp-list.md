@@ -3,7 +3,7 @@
 Pintage, a Pinterest clone, is an image sharing and social media application that allow users to create boards with image pins, which can then be viewed and followed by other users.
 
 ### 1. Hosting on Heroku (03/15/2021)
-### 2. New account creation, login, and guest/demo login (03/16/2021, 1 day)
+### 2. New account creation, login, and guest/demo login (03/16/2021, 3 days)
 * Users can sign up, sign in, log out
 * Users can't use certain features without logging in (creating pins, boards & follows)
 ### 3. Boards and Pins (03/19/2021, 3 days)
