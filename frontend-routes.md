@@ -23,5 +23,3 @@
   * `BoardForm`
 * `/boards/:boardId`
   * `BoardShow`
-* `/follows`
-  * `FollowShow`
