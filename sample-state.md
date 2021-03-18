@@ -70,10 +70,10 @@
         loading : {}
     },
     errors: {
-        
+        session : []
     },
     session : {
-        currentUser : 1
+        id : 1
     }
 }
 
