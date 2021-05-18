@@ -10,14 +10,6 @@
                 pins: [1, 3],
                 boards: [1],
                 followers: [2, 3]
-            },
-            2 : {
-                id: 2,
-                username : 'user2',
-                email: 'user2@gmail.com',
-                pins: [2],
-                boards: [2],
-                followers: [1]     
             }
         },
         pins : {
@@ -67,7 +59,7 @@
         }
     },
     ui : {
-        loading : {}
+        modal : ""
     },
     errors: {
         session : []
